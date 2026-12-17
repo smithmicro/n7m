@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     postgresql-client-15 \
  && pip install --no-cache-dir \
     falcon \
+    "sqlalchemy[asyncio]" \
     nominatim_api==$NOMINATIM_VERSION \
     uvicorn \
  && apt-get purge -y --auto-remove \
